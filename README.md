@@ -29,8 +29,12 @@ Senior Cloud Engineer/Architect with deep experience in backend development (Pyt
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=marcelomarques05&show_icons=true&theme=dark&hide_border=true" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcelomarques05&layout=compact&theme=dark&hide_border=true" width="48%">
+  <img src="https://img.shields.io/github/followers/marcelomarques05?style=for-the-badge&logo=github&label=Followers&color=3b82f6">
+  <img src="https://img.shields.io/github/stars/marcelomarques05?style=for-the-badge&logo=github&label=Stars&color=8b5cf6">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=marcelomarques05&theme=dark&hide_border=true" width="65%">
 </p>
 
 ### Featured Work
