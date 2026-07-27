@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./logo.png" width="120">
+  <img src="./logo.png" width="100%">
 </p>
 
-<h1 align="center">Marcelo Marques</h1>
-<h3 align="center">Senior Cloud Engineer & Architect</h3>
+<h2 align="center">Marcelo Marques</h2>
+<h4 align="center">Senior Cloud Engineer & Architect</h4>
 
 <p align="center">
   <a href="mailto:marcelo@smarques.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
