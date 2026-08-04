@@ -35,10 +35,6 @@ Senior Cloud Engineer/Architect with deep experience in backend development (Pyt
   <img src="https://img.shields.io/github/stars/marcelomarques05?style=for-the-badge&logo=github&label=Stars&color=8b5cf6">
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=marcelomarques05&theme=dark&hide_border=true" width="65%">
-</p>
-
 ### Featured Work
 
 - **Cloud Architecture & Infrastructure** — Designing scalable, resilient systems on GCP using Terraform, Kubernetes, and serverless services.
